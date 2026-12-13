@@ -8,7 +8,7 @@ from the root of the `main` branch.
 
 | Path | File | Language | Content |
 |---|---|---|---|
-| `/` | `index.html` | English | Company, IntelliBrief, services, about, contact |
+| `/` | `index.html` | English | AI-assisted solution development (offer, rules and regulation, track record), IntelliBrief, about, contact |
 | `/de/` | `de/index.html` | German | The same content in German |
 | `/intellibrief/` | `intellibrief/index.html` | English | IntelliBrief product page: features with screenshots, principles, article series, beta links |
 | `/de/intellibrief/` | `de/intellibrief/index.html` | German | The same product page in German |

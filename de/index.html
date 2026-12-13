@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaZaLabs – Software- und KI-Produkte</title>
-<meta name="description" content="SaZaLabs entwickelt KI-gestützte Informationsprodukte. Das erste Produkt, IntelliBrief, macht aus verstreuten Meldungen zusammenhängende, belegte Geschichten. Kostenlose öffentliche Beta im Web, auf iPhone und iPad.">
+<title>SaZaLabs – KI-gestützte Lösungsentwicklung und Softwareprodukte</title>
+<meta name="description" content="SaZaLabs entwickelt Software mit KI-Agenten, mit den Tests, der menschlichen Prüfung und der Nachvollziehbarkeit, die regulierte Umgebungen verlangen (DSGVO, EU AI Act), und schult und begleitet Teams dabei. Eigenes Produkt: IntelliBrief, ein belegbasierter Nachrichtenleser.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <link rel="alternate" hreflang="en" href="https://sazalabs.com/">
@@ -15,9 +15,9 @@
   <div class="wrap">
     <a class="brand" href="/de/"><img src="/favicon.svg" alt="">SaZaLabs</a>
     <nav class="site">
+      <a href="#leistungen">KI-gestützte Entwicklung</a>
+      <a href="#regeln">Regeln und Regulierung</a>
       <a href="/de/intellibrief/">IntelliBrief</a>
-      <a href="#grundsaetze">Grundsätze</a>
-      <a href="#leistungen">Leistungen</a>
       <a href="#ueber-uns">Über uns</a>
       <a href="#kontakt">Kontakt</a>
       <a href="/" hreflang="en" lang="en">English</a>
@@ -28,13 +28,79 @@
 <main>
   <div class="wrap">
     <section class="hero">
-      <h1>Nachrichten verstehen,<br>nicht nur lesen.</h1>
-      <p>SaZaLabs ist ein deutsches Softwareunternehmen, das KI-gestützte Informationsprodukte entwickelt. Unser
-        erstes Produkt, IntelliBrief, macht aus verstreuten Meldungen zusammenhängende, belegte Geschichten, die
-        sich über die Zeit verfolgen lassen.</p>
+      <h1>KI-gestützte Softwareentwicklung,<br>prüfbar von Anfang an.</h1>
+      <p>SaZaLabs ist ein deutsches Softwareunternehmen. Wir entwickeln Software mit KI-Agenten, und zwar mit den
+        Tests, der menschlichen Prüfung und der Nachvollziehbarkeit, die regulierte Umgebungen verlangen. Außerdem
+        schulen und begleiten wir Teams, die so arbeiten wollen. Unser eigenes Produkt, IntelliBrief, entsteht
+        genauso.</p>
+      <div class="actions">
+        <a class="btn primary" href="#leistungen">Unser Angebot</a>
+        <a class="btn secondary" href="#regeln">Wie wir Regeln einhalten</a>
+      </div>
+    </section>
+
+    <section id="leistungen">
+      <h2>KI-gestützte Lösungsentwicklung</h2>
+      <p class="intro">KI-Agenten wie Claude Code, Codex und GitHub Copilot können einen großen Teil eines Systems
+        schreiben. Geschwindigkeit ist dabei der leichte Teil. Schwierig ist Software, die Reviewer, Revision und
+        Datenschutzbeauftragte akzeptieren können. Darauf konzentrieren wir uns.</p>
+      <div class="cards four">
+        <div class="card"><h3>Entwickeln</h3><p>Lösungen und Funktionen, mit KI-Agenten entwickelt und durch
+          schriftliche Leitplanken abgesichert: Agenten-Anweisungen, Review-Regeln, Test-Gates und CI/CD. Python,
+          C#/.NET, Datenpipelines (PostgreSQL, dbt, Snowflake), LLM-Integration und Azure.</p></div>
+        <div class="card"><h3>Prüfen</h3><p>Reviews mit festem Umfang und schriftlichem Bericht: Architektur,
+          CI/CD und DevSecOps, Bereitschaft für KI-Agenten oder eine KI-Funktion vor dem Livegang.</p></div>
+        <div class="card"><h3>Schulen</h3><p>Workshops zu KI-gestützter und agentischer Softwareentwicklung sowie
+          KI-Kompetenz für Entwicklungsteams im Sinne von Artikel 4 des EU AI Act. Halb- oder ganztägig, online
+          oder vor Ort.</p></div>
+        <div class="card"><h3>Begleiten und beraten</h3><p>Einführung von KI-Agenten in ein Team über mehrere
+          Wochen oder Beratung in Teilzeit als Tech Lead oder KI-Berater für Start-ups, KMU und Beratungen.</p></div>
+      </div>
+      <p class="fineprint">Außerdem: Backend- und App-Entwicklung, Azure-Architektur, Infrastructure as Code
+        (Terraform, Bicep) und Auslieferungspipelines. Alle Aufträge remote und in Teilzeit, im passenden Umfang.</p>
+    </section>
+
+    <section id="regeln">
+      <h2>Innerhalb der Regeln</h2>
+      <p class="intro">Auch Software, die mit KI entsteht, unterliegt denselben Regeln wie jede andere Software, und
+        einigen neuen. Jeder Auftrag folgt diesen Grundsätzen; Ihre eigenen Richtlinien kommen hinzu.</p>
+      <ol class="steps">
+        <li><b>Ein Mensch entscheidet.</b> Jede Änderung, die ein Agent vorschlägt, wird von einer Person geprüft
+          und freigegeben. Agenten arbeiten nach schriftlichen Anweisungen und führen nie selbst zusammen.</li>
+        <li><b>Tests als Schranke.</b> Nichts geht ohne automatisierte Tests und Pipeline-Prüfungen live.
+          Modellausgaben werden auf Genauigkeit gemessen, bevor sich jemand darauf verlässt.</li>
+        <li><b>Nachvollziehbar und umkehrbar.</b> Änderungen sind einer Anforderung zugeordnet, dokumentiert und so
+          gebaut, dass sie geprüft und zurückgenommen werden können.</li>
+        <li><b>Datenschutz (DSGVO).</b> Keine personenbezogenen oder vertraulichen Daten in einem KI-Werkzeug ohne
+          Rechtsgrundlage, freigegebenes Werkzeug und Auftragsverarbeitungsvertrag. Datenminimierung gilt auch für
+          Prompts.</li>
+        <li><b>EU AI Act.</b> Jeder Anwendungsfall wird früh auf die geltenden Pflichten geprüft, von Transparenz
+          bis zu Hochrisiko-Anforderungen, und die Nutzerinnen und Nutzer der Werkzeuge erhalten die KI-Kompetenz,
+          die Artikel 4 verlangt.</li>
+        <li><b>Sicher von Anfang an.</b> Keine Secrets in Prompts oder Code, Abhängigkeits- und Code-Scans in der
+          Pipeline, und Ihre Sicherheits- und Change-Management-Regeln gelten für Agenten-Code wie für jeden
+          anderen.</li>
+      </ol>
+      <p class="fineprint">Wir arbeiten mit Ihren Rechts-, Compliance- und Datenschutzteams zusammen. Das ist
+        Ingenieurspraxis, keine Rechtsberatung.</p>
+
+      <h2 class="sub">Referenzen</h2>
+      <div class="cards">
+        <div class="card"><h3>IntelliBrief</h3><p>Unser eigenes Produkt, mit KI-Agenten entwickelt: .NET-Backend auf
+          Azure mit Infrastructure as Code (Bicep), App in React Native, PostgreSQL und dbt. Rund 7.000
+          automatisierte Tests (4.800 Backend, 2.200 App) in 110 Tagen, eine Genauigkeitsprüfung für
+          Modellausgaben und nur lizenzierte Quellen.</p></div>
+        <div class="card"><h3>DSGVO-Datenbereinigung</h3><p>Eine prüfbare, umkehrbare Bereinigung
+          personenbezogener Daten in einem komplexen Altsystem im Bankumfeld, vollständig mit KI-Agenten
+          entwickelt.</p></div>
+        <div class="card"><h3>Erfahrung in regulierter IT</h3><p>Langjährige IT-Führung im Bankwesen unter DORA-,
+          EBA- und DSGVO-Anforderungen, einschließlich Zusammenarbeit mit interner und externer Revision;
+          Big-Four-Beratung (PwC, KPMG); Promotion in Mathematik.</p></div>
+      </div>
     </section>
 
     <section id="intellibrief">
+      <h2>Unser Produkt: IntelliBrief</h2>
       <div class="product">
         <span class="tag">Kostenlose öffentliche Beta · Web, iPhone und iPad</span>
         <h3>IntelliBrief</h3>
@@ -76,7 +142,7 @@
     </section>
 
     <section id="grundsaetze">
-      <h2>Grundsätze</h2>
+      <h2>Grundsätze von IntelliBrief</h2>
       <div class="cards">
         <div class="card"><h3>Quellen zuerst</h3><p>KI unterstützt Auswahl und Zusammenfassung, ersetzt aber nicht
           die Belege. Die Originalquellen bleiben bei jeder Geschichte sichtbar.</p></div>
@@ -102,8 +168,9 @@
     <section id="ueber-uns">
       <h2>Über uns</h2>
       <p>SaZaLabs ist ein Einzelunternehmen mit Sitz in Kaarst, gegründet von Dr. Saeid Zarghani, einem
-        Softwareentwickler mit langjähriger Erfahrung in KI- und Cloud-Technologien. Das Unternehmen entwickelt
-        eigene Softwareprodukte und übernimmt ausgewählte Entwicklungs- und Beratungsprojekte.</p>
+        Softwareentwickler und IT-Leiter mit Promotion in Mathematik und langjähriger Erfahrung in Bank-IT,
+        Beratung, KI- und Cloud-Technologien. Das Unternehmen entwickelt eigene Softwareprodukte und übernimmt
+        ausgewählte Aufträge in KI-gestützter Entwicklung, Reviews, Schulung und Beratung.</p>
       <ul class="timeline">
         <li><span>Juli 2026</span> Beginn der Entwicklung von IntelliBrief.</li>
         <li><span>6. Oktober 2026</span> Gewerbeanmeldung von SaZaLabs bei der Stadt Kaarst.</li>
@@ -114,7 +181,8 @@
 
     <section id="kontakt">
       <h2>Kontakt</h2>
-      <p class="contact">Allgemeine Anfragen: <a href="mailto:info@sazalabs.com">info@sazalabs.com</a><br>
+      <p class="contact">Projekte, Reviews und Workshops: <a href="mailto:info@sazalabs.com?subject=Projektanfrage">info@sazalabs.com</a><br>
+        Allgemeine Anfragen: <a href="mailto:info@sazalabs.com">info@sazalabs.com</a><br>
         Produkt-Support: <a href="mailto:support@sazalabs.com">support@sazalabs.com</a><br>
         Benachrichtigung zum Marktstart: <a href="mailto:info@sazalabs.com?subject=IntelliBrief%20Marktstart">info@sazalabs.com</a></p>
     </section>

@@ -114,3 +114,9 @@ footer.site a { color: var(--muted); }
 .series { grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); }
 .shot.wide { padding: 0 0 44px; }
 @media (max-width: 480px) { .series { grid-template-columns: 1fr; } }
+
+/* Home: services and rules */
+.hero .actions { margin-top: 26px; }
+section .intro { margin: 0 0 20px; }
+.fineprint { color: var(--muted); font-size: 15px; margin: 16px 0 0; }
+#rules .steps, #regeln .steps { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }

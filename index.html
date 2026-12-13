@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaZaLabs – Software and AI products</title>
-<meta name="description" content="SaZaLabs builds AI-assisted information products. Its first product, IntelliBrief, turns scattered reporting into connected, source-backed stories. Free public beta on the web, iPhone and iPad.">
+<title>SaZaLabs – AI-assisted solution development and software products</title>
+<meta name="description" content="SaZaLabs develops software with AI coding agents, with the tests, human review and audit trail that regulated environments require (GDPR, EU AI Act), and trains and coaches teams to work this way. Own product: IntelliBrief, a source-backed news reader.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <link rel="alternate" hreflang="de" href="https://sazalabs.com/de/">
@@ -15,9 +15,9 @@
   <div class="wrap">
     <a class="brand" href="/"><img src="/favicon.svg" alt="">SaZaLabs</a>
     <nav class="site">
+      <a href="#services">AI-assisted development</a>
+      <a href="#rules">Rules and regulation</a>
       <a href="/intellibrief/">IntelliBrief</a>
-      <a href="#principles">Principles</a>
-      <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
       <a href="/de/" hreflang="de" lang="de">Deutsch</a>
@@ -28,12 +28,76 @@
 <main>
   <div class="wrap">
     <section class="hero">
-      <h1>Understanding the news,<br>not just reading it.</h1>
-      <p>SaZaLabs is a German software company building AI-assisted information products. Our first product,
-        IntelliBrief, turns scattered reporting into connected, source-backed stories you can follow over time.</p>
+      <h1>AI-assisted software development,<br>built to pass review.</h1>
+      <p>SaZaLabs is a German software company. We build software with AI coding agents, and with the tests,
+        human review and audit trail that regulated environments require. We also train and coach teams that
+        want to work this way. Our own product, IntelliBrief, is built the same way.</p>
+      <div class="actions">
+        <a class="btn primary" href="#services">What we offer</a>
+        <a class="btn secondary" href="#rules">How we stay within the rules</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>AI-assisted solution development</h2>
+      <p class="intro">AI coding agents such as Claude Code, Codex and GitHub Copilot can write a large share of a
+        system. Speed is the easy part. The hard part is software that your reviewers, auditors and data
+        protection officer can accept. That is what we focus on.</p>
+      <div class="cards four">
+        <div class="card"><h3>Build</h3><p>Solutions and features developed with AI agents under written guardrails:
+          agent instructions, review rules, test gates and CI/CD. Python, C#/.NET, data pipelines (PostgreSQL, dbt,
+          Snowflake), LLM integration and Azure.</p></div>
+        <div class="card"><h3>Review</h3><p>Fixed-scope reviews with a written report: architecture, CI/CD and
+          DevSecOps, readiness for AI coding agents, or an AI feature before it goes live.</p></div>
+        <div class="card"><h3>Train</h3><p>Workshops on AI-assisted and agentic software development, and AI
+          literacy for development teams in the sense of Article 4 of the EU AI Act. Half-day or full-day,
+          online or on site.</p></div>
+        <div class="card"><h3>Coach and advise</h3><p>Introducing AI coding agents into a team over several weeks,
+          or part-time advisory as tech lead or AI advisor for start-ups, SMEs and consultancies.</p></div>
+      </div>
+      <p class="fineprint">Also available: backend and mobile software engineering, Azure architecture,
+        infrastructure as code (Terraform, Bicep) and delivery pipelines. All engagements are remote and
+        part-time, scoped to fit.</p>
+    </section>
+
+    <section id="rules">
+      <h2>Within the rules</h2>
+      <p class="intro">Software built with AI is still subject to the same rules as any other software, and to a
+        few new ones. Every engagement follows these practices, and your own policies come on top.</p>
+      <ol class="steps">
+        <li><b>A person decides.</b> Every change an agent proposes is reviewed and approved by a person. Agents
+          work under written instructions and never merge on their own.</li>
+        <li><b>Tests are the gate.</b> Nothing ships without automated tests and pipeline checks. Model output is
+          measured for accuracy before anyone relies on it.</li>
+        <li><b>Traceable and reversible.</b> Changes are linked to a requirement, documented and designed so
+          that they can be audited and rolled back.</li>
+        <li><b>Data protection (GDPR).</b> No personal or confidential data goes into an AI tool without a legal
+          basis, an approved tool and a data processing agreement. Data minimisation applies to prompts too.</li>
+        <li><b>EU AI Act.</b> Each use case is checked early for the obligations that apply to it, from
+          transparency to high-risk requirements, and the people using the tools get the AI literacy Article 4
+          asks for.</li>
+        <li><b>Secure by default.</b> No secrets in prompts or code, dependency and code scanning in the pipeline,
+          and your security and change-management rules apply to agent output as to any other code.</li>
+      </ol>
+      <p class="fineprint">We work alongside your legal, compliance and data protection teams. This is engineering
+        practice, not legal advice.</p>
+
+      <h2 class="sub">Track record</h2>
+      <div class="cards">
+        <div class="card"><h3>IntelliBrief</h3><p>Our own product, developed with AI agents: a .NET backend on Azure
+          with infrastructure as code (Bicep), a React Native app, PostgreSQL and dbt. About 7,000 automated tests
+          (4,800 backend, 2,200 app) written in 110 days, an accuracy gate for model output and licensed sources
+          only.</p></div>
+        <div class="card"><h3>GDPR data remediation</h3><p>An auditable, reversible clean-up of personal data in a
+          complex legacy system in banking, developed entirely with AI agents.</p></div>
+        <div class="card"><h3>Regulated IT background</h3><p>Years of IT leadership in banking under DORA, EBA and
+          GDPR requirements, including work with internal and external audit; Big Four consulting (PwC, KPMG);
+          PhD in mathematics.</p></div>
+      </div>
     </section>
 
     <section id="intellibrief">
+      <h2>Our product: IntelliBrief</h2>
       <div class="product">
         <span class="tag">Free public beta · Web, iPhone and iPad</span>
         <h3>IntelliBrief</h3>
@@ -72,7 +136,7 @@
     </section>
 
     <section id="principles">
-      <h2>Principles</h2>
+      <h2>Principles behind IntelliBrief</h2>
       <div class="cards">
         <div class="card"><h3>Sources first</h3><p>AI helps select and summarise; it does not replace the
           evidence. Original sources stay visible on every story.</p></div>
@@ -97,8 +161,9 @@
     <section id="about">
       <h2>About</h2>
       <p>SaZaLabs is a sole proprietorship based in Kaarst, Germany, founded by Dr. Saeid Zarghani, a software
-        engineer with many years of experience in AI and cloud technologies. The company develops its own software
-        products and takes on selected engineering and consulting projects.</p>
+        engineer and IT lead with a PhD in mathematics and many years of experience in banking IT, consulting, AI
+        and cloud technologies. The company develops its own software products and takes on selected
+        AI-assisted development, review, training and advisory engagements.</p>
       <ul class="timeline">
         <li><span>July 2026</span> Development of IntelliBrief begins.</li>
         <li><span>6 October 2026</span> SaZaLabs registered as a business with the city of Kaarst.</li>
@@ -109,7 +174,8 @@
 
     <section id="contact">
       <h2>Contact</h2>
-      <p class="contact">General enquiries: <a href="mailto:info@sazalabs.com">info@sazalabs.com</a><br>
+      <p class="contact">Projects, reviews and workshops: <a href="mailto:info@sazalabs.com?subject=Project%20enquiry">info@sazalabs.com</a><br>
+        General enquiries: <a href="mailto:info@sazalabs.com">info@sazalabs.com</a><br>
         Product support: <a href="mailto:support@sazalabs.com">support@sazalabs.com</a><br>
         Tell me when IntelliBrief launches: <a href="mailto:info@sazalabs.com?subject=IntelliBrief%20launch">info@sazalabs.com</a></p>
     </section>
