@@ -17,7 +17,7 @@ from the root of the `main` branch.
 
 Shared files: `style.css` (light and dark theme via `prefers-color-scheme`,
 responsive), `favicon.svg` (also the logo in the header), `CNAME` (the
-custom domain for GitHub Pages) and `.nojekyll` (serve the files as they
+custom domain for GitHub Pages) `img/` (home page images, JPEG) and `.nojekyll` (serve the files as they
 are, without Jekyll processing).
 
 The English and German home pages carry the same content. When one
