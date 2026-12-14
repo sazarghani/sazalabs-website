@@ -15,10 +15,38 @@ from the root of the `main` branch.
 | `/impressum.html` | `impressum.html` | German | Legal notice (§ 5 DDG) |
 | `/datenschutz.html` | `datenschutz.html` | German, English summary | Privacy policy of the website |
 
-Shared files: `style.css` (light and dark theme via `prefers-color-scheme`,
-responsive), `favicon.svg` (also the logo in the header), `CNAME` (the
-custom domain for GitHub Pages) `img/` (home page images, JPEG) and `.nojekyll` (serve the files as they
-are, without Jekyll processing).
+Shared files: `style.css` (responsive cobalt-and-paper design with automatic
+light/dark appearances), `favicon.png` (the sailboat icon; `favicon.svg` keeps the
+old icon URL working with the same artwork), `CNAME` (the custom domain for GitHub
+Pages), `img/` (local home-page artwork) and `.nojekyll` (serve files without
+Jekyll processing). The header uses `img/sazalabs-sailboat.png`; the illustrated
+founder portrait is `img/saeid-illustrated.webp`. The supplied photograph and
+reference templates are not published.
+
+## Design (14 December 2026)
+
+The home pages use an editorial three-panel hero: introduction, illustrated
+founder, and IntelliBrief. A compact studio strip leads into numbered sections,
+native expandable service descriptions, engineering practice, product imagery,
+principles, background and contact. All previous home-page paragraphs remain;
+the duplicate services anchor has been corrected. The product and legal pages
+share the typography, navigation, responsive paper canvas and logo. Legal body
+text is unchanged.
+
+The site remains plain HTML/CSS: no JavaScript, build tooling, trackers, external
+fonts or contact-form service. `<details>` works with touch and keyboard without
+scripts. There are skip links, visible focus states, responsive layouts, dark
+mode and reduced-motion handling. English and German versions must stay aligned.
+See [design notes and the portrait-generation prompt](docs/design.md).
+
+Before publishing, preview `/`, `/de/`, both product pages, the legal notice and
+privacy page. Verify section/language links, service/product disclosures, the
+mail links, and the two beta links. Check narrow/wide and light/dark layouts and
+increased text sizes. The local redesign was checked in isolated Chrome across
+30 page/layout combinations (1440 desktop, 390 phone, 820 tablet, desktop dark
+and enlarged text), including local links, image loading and no external
+resource requests. Safari/Firefox and physical-device visual acceptance remain
+manual checks. A local commit does not publish; pushing `main` triggers Pages.
 
 The English and German home pages carry the same content. When one
 changes, change the other in the same commit. The same applies to the two
